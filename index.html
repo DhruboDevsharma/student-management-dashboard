@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Student Management Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage">
+
+<h1>Admin Login</h1>
+
+<input type="text" id="username" placeholder="Username"><br>
+<input type="password" id="password" placeholder="Password"><br>
+
+<button onclick="login()">Login</button>
+
+<p>Username: admin | Password: 1234</p>
+
+</div>
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" style="display:none">
+
+<h1>Student Management Dashboard</h1>
+
+
+<div class="stats">
+
+<p id="totalStudents"></p>
+<p id="paidFees"></p>
+<p id="pendingFees"></p>
+
+</div>
+
+
+<input type="text" id="search" placeholder="Search Student..." onkeyup="searchStudent()">
+
+
+
+<select id="departmentFilter" onchange="filterDepartment()">
+
+<option value="all">All Departments</option>
+<option value="Computer Science">Computer Science</option>
+<option value="Information Technology">Information Technology</option>
+<option value="Software Engineering">Software Engineering</option>
+<option value="Electrical Engineering">Electrical Engineering</option>
+<option value="Mechanical Engineering">Mechanical Engineering</option>
+<option value="Civil Engineering">Civil Engineering</option>
+<option value="Data Science">Data Science</option>
+
+</select>
+
+
+<table>
+
+<thead>
+
+<tr>
+<th>Name</th>
+<th>Roll</th>
+<th>Department</th>
+<th>Section</th>
+<th>Year</th>
+<th>Division</th>
+<th>Fees</th>
+</tr>
+
+</thead>
+
+<tbody id="studentList"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
