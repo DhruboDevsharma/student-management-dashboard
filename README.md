@@ -1,2 +1,26 @@
-# student-management-dashboard
-ThisA web-based student management system that loads large student datasets from a CSV file and provides admin login, search, filtering, and fee status visualization.
+# Student Management Dashboard
+
+A web-based student management dashboard built with HTML, CSS, and JavaScript.
+
+## Features
+- Admin login authentication
+- Large CSV dataset handling (1000+ students)
+- Dynamic student search
+- Department filtering
+- Fee status highlighting
+- Dashboard statistics
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- CSV Data Handling
+
+## Project Structure
+
+student-management-dashboard
+│
+├── index.html
+├── style.css
+├── script.js
+└── student_dataset_large.csv
